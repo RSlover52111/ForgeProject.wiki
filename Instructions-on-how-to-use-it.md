@@ -1,4 +1,4 @@
-# Here are the instructions on how to use it (via GitHub Codespaces)
+# Instructions on how to use it (via GitHub Codespaces)
 **What you will need:**
 - A GitHub account
 - A browser
